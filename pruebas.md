@@ -10,3 +10,7 @@ La historia de Natsuki Subaru es sencilla, sin embargo implica un desarrollo muy
 5. Arco de la Prueba del Cementerio
 6. Arco de la Ciudad portuaria
 7. Arco de la Biblioteca
+
+## Acerca de mi
+Solo soy un fiel sirviente que no tiene vida
+
