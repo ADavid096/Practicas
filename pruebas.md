@@ -14,3 +14,5 @@ La historia de Natsuki Subaru es sencilla, sin embargo implica un desarrollo muy
 ## Acerca de mi
 Solo soy un fiel sirviente que no tiene vida
 
+## Cierre
+Este es un articulo random que solo es para probar GIT.
