@@ -1,0 +1,12 @@
+# Natsuki Subaru
+## Historia
+La historia de Natsuki Subaru es sencilla, sin embargo implica un desarrollo muy dificil para el personaje, debido a su personalidad y a sus **traumas** que trae de su vida en Japon, a pesar de todo, lo mueve una *determinacion* increible que siempre se cuestiona en la serie
+
+## Arcos
+1. Arco de llegada al mundo
+2. Arco de la Mansion de Roswaal
+3. Arco de la Ballena Blanca
+4. Arco de la Pereza
+5. Arco de la Prueba del Cementerio
+6. Arco de la Ciudad portuaria
+7. Arco de la Biblioteca
