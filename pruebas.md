@@ -16,3 +16,6 @@ Solo soy un fiel sirviente que no tiene vida
 
 ## Cierre
 Este es un articulo random que solo es para probar GIT.
+
+## Hobbies
+Me gusta ver anime, peliculas y hacer deportes como voley y futbol.
