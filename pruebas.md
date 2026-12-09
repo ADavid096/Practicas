@@ -16,3 +16,6 @@ Solo soy un fiel sirviente que no tiene vida
 
 ## Cierre
 Este es un articulo random que solo es para probar GIT.
+
+## Skills
+No tengo ninguno pero lo que sea que tenga estoy bien con compartirlo
