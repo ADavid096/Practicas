@@ -16,3 +16,6 @@ Solo soy un fiel sirviente que no tiene vida
 
 ## Cierre
 Este es un articulo random que solo es para probar GIT.
+
+## Familia
+Tengo padres y hermana, no busco mas, aunque me hubiera gustado formar una familia, pero por ahora F
