@@ -22,3 +22,6 @@ Tengo padres y hermana, no busco mas, aunque me hubiera gustado formar una famil
 
 ## Hobbies
 Me gusta ver anime, peliculas y hacer deportes como voley y futbol.
+
+## Skills
+No tengo ninguno pero lo que sea que tenga estoy bien con compartirlo
